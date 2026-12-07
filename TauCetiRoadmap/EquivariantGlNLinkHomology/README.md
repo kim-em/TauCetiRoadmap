@@ -294,6 +294,44 @@ pattern of totalized insertion); Mathlib `CategoryTheory.Mat_`,
   inputs multiplies the inserted object by `(−1)^(1·1) = −1`; with both in degree `0` the
   relabelling is the identity.
 
+### 1.5a Rectangular complexes as a locally DG monoidal 2-category
+
+Fix the rank and equivariant coefficients of §1.5. Take objects to be ordered words of signed
+boundary labels. For words `u, v`, take 1-morphisms from `u` to `v` to be bounded complexes of
+shifted webs in a rectangle with bottom boundary `u` and top boundary `v`, using Foams' boundary
+orientation convention. Give this Hom category its DG enrichment: a cochain of degree `p` from
+`C` to `D` consists of foam matrices `fⁱ : Cⁱ → Dⁱ⁺ᵖ` in the additive envelope of §1.5.
+Keep the internal grading of the foam matrices separate. Use the Hom differential
+`∂f = d_D f − (−1)^p f d_C` and matrix composition.
+
+Use vertical stacking for composition of 1-morphisms and side-by-side juxtaposition for their
+external tensor product; on objects the tensor product concatenates the words. Both operations
+are the rectangular instances of §1.5 insertion. Extend each to homogeneous Hom cochains by
+the Koszul rule of Convention 6: on a summand of input degrees `i,j`, inserting maps of degrees
+`p,q` contributes the sign `(−1)^(qi)` in the indicated input order. Prove that the operations
+are DG functors from the tensor product of the corresponding DG categories. Use straight
+identity webs in degree zero and the empty word for the units. Lift the associators, unitors
+and interchange comparisons of Foams Layer 3 to closed degree-zero isomorphisms via the
+reindexings of §1.5. Prove naturality on homogeneous cochains and coherence under rectangular
+substitution, including the Koszul permutation when stacking two juxtaposed pairs.
+
+Taking cohomology in Hom degree zero (and internal degree zero for grading-preserving maps)
+gives the monoidal 2-category with chain maps modulo chain homotopy as 2-morphisms. Prove
+that its stacking and tensor product agree with the corresponding operations of §1.5 on
+homotopy categories. This supplies the setting for a later braiding: a slide past a merge or
+split would be an invertible 2-morphism of bidegree `(0,0)` in this category.
+
+*Needs:* §1.5; Foams Layer 3 and §4.1 (rectangular composition, tensor product and coherence).
+
+**Checks.**
+- For composable homogeneous maps, `(f′ ⊗ g′)(f ⊗ g) = (−1)^(|g′||f|)(f′f ⊗ g′g)`.
+  Take `f` and `g′` to be identity foam entries of degree-one cochains between one-term
+  complexes supported in successive degrees, and `f′, g` to be identity chain maps.
+  The two orders differ by a minus sign. With all four maps in degree zero the sign is positive.
+- For three juxtaposed cochains of degrees `p,q,r` on inputs of degrees `i,j,k`, the two
+  parenthesizations have exponents `qi + r(i+j)` and `rj + (q+r)i`. These agree term by term
+  under the canonical flattening of the three indices.
+
 ### Dependencies
 
 Mathlib: multivariate and symmetric polynomials, monic polynomials, the Chinese remainder theorem,
