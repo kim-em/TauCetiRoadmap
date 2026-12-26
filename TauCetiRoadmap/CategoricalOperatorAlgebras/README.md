@@ -641,9 +641,9 @@ PivotalSpherical 9.2. With the norm and dagger of C it is a C*-category
   structure it induces is the restriction in PivotalSpherical 9.2 of the one
   induced on C.
 - The inclusion is a fully faithful dagger tensor functor
-  (`TauCeti.DaggerTensorFunctor`). A fully faithful dagger tensor functor
-  F:C→D with unitary tensorator restricts to a unitary monoidal equivalence
-  ⟨X⟩≃⟨F(X)⟩.
+  (`TauCeti.DaggerTensorFunctor`). A fully faithful ℂ-linear dagger tensor
+  functor F:C→D with unitary tensorator, into a unitary tensor category D,
+  restricts to a unitary monoidal equivalence ⟨X⟩≃⟨F(X)⟩.
 
 **Checks.**
 
