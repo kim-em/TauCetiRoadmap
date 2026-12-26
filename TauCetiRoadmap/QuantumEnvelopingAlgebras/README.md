@@ -1074,7 +1074,8 @@ conditions then reduce to `L′/2 ≥ 2`; for `G₂` it is nondivisible unless `
 conditions then reduce to `L′/3 ≥ 2`; simply-laced data satisfy the conditions at every order.
 For the normalized symmetrizer these are `𝓁 = 4` (`L = 2`) and `𝓁 = 3, 6` (`L = 3`). At these
 orders the sequence has kernel of type `A₁^(×n)`, `D_n`, `D₄`, `A₂` and quotient of type `C_n`
-(braided for `n ≥ 3`, where `E_(α₁)` and `E_(α₂)` braid by `ζ^(−2) = −1`), `B_n`, `F₄` (braided),
+(braided for `n ≥ 3`, where two adjacent long simple roots `αᵢ`, `αⱼ` of `B_n` have
+`ℓᵢ = ℓⱼ = 1` and `E_(αᵢ)`, `E_(αⱼ)` braid by `ζ^(−2) = −1`), `B_n`, `F₄` (braided),
 `G₂` (braided at `𝓁 = 6`) respectively, and the roadmap's Frobenius theorem
 there is this half-algebra sequence and its negative analogue; no modified-algebra map is
 asserted at these orders. `G₂` at `𝓁 = 4` is covered by 5.3 (nondivisible) and also here, with the
