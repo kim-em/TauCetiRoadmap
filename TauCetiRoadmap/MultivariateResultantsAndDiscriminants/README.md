@@ -443,11 +443,21 @@ degree-zero inertia ideal (§2.1, flat coefficient rings) and sends `Res` to a u
 *Proof route.* Linear combinations and linear changes: over the generic matrix and the generic
 forms, both sides lie in the degree-zero inertia ideal after inverting `det M` (the two families
 generate the same ideal there; §2.1, flat coefficient rings), `det M` is prime and does not divide
-`Res`, and the degrees of §§3.1–3.2 and the identity matrix fix the factor. Divisibility is
-Jouanolou's §5.6 and generalized divisibility his Proposition 6.2.1.
+`Res`, and the degrees of §§3.1–3.2 and the identity matrix fix the factor.
+
+Divisibility: as `G i ∈ (F)` and `F`, `G` are homogeneous, taking components of degree
+`e i` writes `G i = ∑_j h_{ij} F j` with `h_{ij}` homogeneous of degree `e i − d j` (no term
+when `e i < d j`). Take `F = genericForm k d` and generic forms `h_{ij}` of these degrees, `k` the
+polynomial ring over `ℤ` in the coefficients of the `h_{ij}`, and `G i = ∑_j h_{ij} F j`. Then
+`Res(G)` is a degree-zero inertia form of `G` (§2.1, inertia), hence of `F`, since `(G) ⊆ (F)`;
+so the image of `universalResultant d` divides it (§2.1, flat coefficient rings), and
+specializing `F` and the `h_{ij}` (§2.1, specialization) gives the statement. Generalized
+divisibility is Jouanolou's Proposition 6.2.1; the sources read state it without proof, and its
+proof in the memoir was not checked.
 
 *Needs:* §§2.1–2.2, 3.1–3.2; Tau Ceti `MvPolynomial.linearSubst`, `MvPolynomial.linearSubst_X`,
-`MvPolynomial.IsHomogeneous.linearSubst`; Mathlib `Matrix.det`.
+`MvPolynomial.IsHomogeneous.linearSubst`; Mathlib `Matrix.det`,
+`MvPolynomial.homogeneousComponent`, `Submodule.colon_mono`.
 
 **Checks.**
 - `M = diag(t, 1, …, 1)` on `F = (X_i^{d i})`: `F₀ ∘ M = t^{d₀} X₀^{d₀}`, so by §3.2
