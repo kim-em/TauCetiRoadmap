@@ -457,8 +457,8 @@ the roles of the two data exchanged.
   `X ⊆ X̃`). Such an `s̃` need not lie in `k`. It exists in a finite extension of `k`, and extending
   `k` changes neither the characters of the `Δ(λ)` nor these scalars, so the reduction is made there.
 
-*Needs:* 1.1, 1.3–1.5 (and 2.2–2.3 for the braided statement, which is used only from Layer 3
-on); QuantumEnvelopingAlgebras 0.1 (maps of data), 5.3 (the presentation of `U̇_A`).
+*Needs:* 1.1, 1.3–1.5 (and 2.2–2.3 and 3.4 for the braided statements, which are used only from
+Layer 3 on); QuantumEnvelopingAlgebras 0.1 (maps of data), 5.3 (the presentation of `U̇_A`).
 
 **Checks.**
 
