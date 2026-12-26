@@ -3,7 +3,7 @@
 [[section]]
 key = "QuantumGroupsAtRootsOfUnity.3.5"
 from_fp = "051c82485213"
-to_fp = "b32d84d2f779"
+to_fp = "cbaa8caac8a0"
 fp_rule = 1
 kind = "strengthened"
 note = "New section, the quasi-minuscule tensor rule. The earlier fingerprint belongs to a supplier-contract bullet about TemperleyLieb 3.5, which is unchanged."
